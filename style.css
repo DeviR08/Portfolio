@@ -1,0 +1,167 @@
+* {
+    padding: 5px;
+    cursor: pointer;
+
+}
+
+/* header {
+    background-image: url('./imahes/bg2.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100%;
+} */
+
+header h1 {
+    font-family: "Playfair Display", serif;
+    color: #320837;
+}
+
+header h3 {
+    overflow: hidden;
+}
+
+header span {
+    animation-name: role;
+    animation-duration: infinite;
+
+}
+
+/* home section  */
+
+.home>div>div>h1 {
+    font-family: "Playfair Display", serif;
+    color: #320837;
+}
+
+.home h3 {
+    font-size: 25px;
+    font-weight: 600;
+    color: #39053e;
+    height: 45px;
+   
+}
+
+.home span {
+    display: block;
+    animation-name: changeText;
+    animation-duration: 6s infinite;
+}
+
+@media (max-width:1400px) {
+     .home>div:nth-child(2) img{
+        width: 100%;
+        height: 100%;
+    }
+    
+}
+
+@media (max-width:1150px) {
+    .home{
+        flex-wrap: flex;
+        flex-direction: column;
+       
+    }
+    .home>div{
+        width:100%;
+    }
+    
+}
+
+/* About me */
+
+@media (max-width:1380px) {
+    .aboutme>div>div{
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+
+    .aboutme>div>div:nth-child(1) img{
+        width: 70%;
+        height:50%
+    }
+    
+}
+
+@media (max-width:1070px) {
+    .aboutme>div{
+        flex-wrap: wrap;
+        flex-direction: column;
+    }
+
+    .aboutme>div>div{
+     
+    }
+    
+}
+/* ----------------- skill---------------- */
+.lan {
+    font-size: 20px;
+}
+
+.lan>div:nth-child(1) img {
+    margin-left: 30px;
+}
+
+.lan img {
+    width: 60px;
+}
+
+.lan h2 {
+    background-color: white;
+    flex-wrap: wrap;
+    width: 220px;
+}
+
+.lan>div>div{
+  background-image: url('./imahes/bgskill.png');
+}
+
+.lan div {
+    padding: 10px;
+    
+
+}
+
+@media (max-width: 1530px) {
+    .lan {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .lan > div {
+        width: 80%;
+        height: fit-content;
+        
+    }
+
+    .lan > div > h1 {
+        margin-bottom: 15px;
+        margin-top: 0;
+       
+    }
+
+    .lan>div>div>div{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content:space-between ;
+    }
+     
+    .lan>div>div{
+        display: flex;
+        flex-direction: row;
+        height: auto;
+         justify-content:space-between ;
+        
+    }
+}
+
+/* //////////////////// Project section /////////////////// */
+.project {
+    margin-top: 10px;
+}
+
+.project>div {
+    padding: 10px;
+}
